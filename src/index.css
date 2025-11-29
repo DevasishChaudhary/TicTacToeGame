@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+ 
+body{
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.outer{
+    position: relative;
+    flex-direction: column;
+    background-color: azure;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.box{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2px;
+    margin: 1px;
+    /* height: 100px; */
+}
+
+.btn{
+    width: 100px;
+    height: 100px;
+    font-size: 60px;
+} 
+
+button{
+    height: 50px;
+    width: 200px;
+    font-size: 30px;
+}
+
+
+p{
+    border:2px solid black;
+    color: green;
+    /* position: fixed; */
+    margin: 2px;
+    bottom: 12px;
+    left: 50%;
+    background-color: azure;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-size: 50px;
+    font-weight: bold;
+
+  
+}
